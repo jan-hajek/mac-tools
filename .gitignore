@@ -1,0 +1,10 @@
+.build/
+*.app/
+.DS_Store
+.idea/
+
+# personal data, never commit
+config.json
+tabs.json
+clipboard.json
+blobs/
